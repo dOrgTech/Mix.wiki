@@ -1,4 +1,4 @@
-Goal: Make it as easy as possible for protocols to integrate with the Mix.eth front end. Have a standard interface for interacting with protocols in both the inferface AND underlying design.
+Goal: Make it as easy as possible for protocols to integrate with the Mix.eth front end. Have a standard method for interacting with protocols in both the inferface AND underlying design.
 
 The app should be designed in such a way that minimal changes are needed to add a new protocol, and the changes are isolated from the rest of the system as much as possible.
 
