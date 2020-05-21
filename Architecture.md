@@ -3,28 +3,32 @@ Goal: Make it as easy as possible for protocols to integrate with the Mix.eth fr
 The app should be designed in such a way that minimal changes are needed to add a new protocol, and the changes are isolated from the rest of the system as much as possible.
 
 ## Zerion DeFi SDK
-Zerions' general approach is to have a standardized way to interpret value within DeFi protocols and complex derivative tokens. It also features on-chain registry of protocols and assets, with some metadata.
+[Blog Explainer](https://blog.zerion.io/defi-sdk-making-money-lego-work-1dc08b8982cf)
 
-It has contracts called **Adapters** that provide the standard interface to getting balances of assets & debt within protocols, as well as for interpretting the value of complex derivative tokens.
+Zerions' general approach is to have a standardized way to interpret value within DeFi protocols and complex derivative tokens, via on-chain reader contracts. It also features an on-chain registry of protocols and assets, that maintains some metadata.
 
-This very much aligns with Mix' architecture goal. We'll utilize the DeFi SDK value reading capabilities and expand upon it's 'Adapter' design to provide a standard interface for write actions.
+It's fundamentally about contracts called **Adapters** that provide the standard interface to getting balances of assets & debt within protocols, as well as for interpreting the value of complex derivative tokens.
+
+This very much aligns with Mix' architecture goal. We'll utilize the DeFi SDK value reading capabilities and expand upon it's 'Adapter' paradigm to provide a standard interface for write actions.
+
+Each protocol adapter will have it's functionality mapped to standardized actions like invest(), withdraw(), etc..
 
 ## Widgets
-Mix functionality is grouped into 'Widgets'. Each protocol should be useable with a widget via the same interface as other protocols. 
+Mix functionality is grouped into 'Widgets'. Most added protocols & assets should be automatically useable with widgets it is compatible with with just the config file & adapter.
 
-
-
-Portfolio
+##### Portfolio Widget
 ![](https://aws1.discourse-cdn.com/standard14/uploads/daostack/original/1X/8bd399f2d39c9c52aa1b66c006c09595f3dd7fd1.png)
 
-Earn Interest
+##### Earn Interest Widget
+![](https://aws1.discourse-cdn.com/standard14/uploads/daostack/original/1X/03faa52c883ac959f589516a49a3a8487fbbde46.png)
 
-The user will simply select an asset + protocol, and the UI component will perform the same action on the ProtocolAdapter selected.
+The user will simply select an asset + protocol, and the UI component will perform the correct actions based on the appropriate ProtocolAdapter.
 
+##### Mix Assets Widget
+![](https://aws1.discourse-cdn.com/standard14/uploads/daostack/original/1X/997ce6ad6028048242a2ed93967d41c2a083fd3d.png)
 
-Mix Assets
-
-Withdraw
+##### ## Withdraw Widget?
+<Design Pending>
 
 ### dxDAO: Decentralized Config
 The registry functionality could be expanded to essentially serve as a TCR for supported protocols and tokens within Mix. This is an alternative to just updating a config file and pushing a new version of the website out.
