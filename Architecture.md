@@ -2,7 +2,7 @@ Goal: Make it as easy as possible for protocols to integrate with the Mix.eth fr
 
 The app should be designed in such a way that minimal changes are needed to add a new protocol, and the changes are isolated from the rest of the system as much as possible.
 
-## Zerion DeFi SDK
+## A helpful resource: Zerion DeFi SDK
 [Blog Explainer](https://blog.zerion.io/defi-sdk-making-money-lego-work-1dc08b8982cf)
 
 Zerions' general approach is to have a standardized way to interpret value within DeFi protocols and complex derivative tokens, via on-chain reader contracts. It also features an on-chain registry of protocols and assets, that maintains some metadata.
