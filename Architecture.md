@@ -27,7 +27,7 @@ The user will simply select an asset + protocol, and the UI component will perfo
 ##### Mix Assets Widget
 ![](https://aws1.discourse-cdn.com/standard14/uploads/daostack/original/1X/997ce6ad6028048242a2ed93967d41c2a083fd3d.png)
 
-##### ## Withdraw Widget?
+##### Withdraw Widget?
 <Design Pending>
 
 ### dxDAO: Decentralized Config
