@@ -4,6 +4,8 @@
 
 
 ### Protocol Integrations
-* By supporting protocols, Mix users are more inclined to use them. Once Mix has a sufficiently large userbase, this is an opportunity for partnerships.
+* By supporting protocols, Mix users are more inclined to use them. Once Mix has a sufficiently large userbase, this is an opportunity for partnerships. Acquire users -> protocols want users -> protocols will pay 
 
 * There is also potentially custom development work.
+
+
