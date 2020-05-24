@@ -9,3 +9,6 @@ https://mydefi.org/apps
 
 ### Frontier Wallet
 https://frontierwallet.com/
+
+### Zapper.fi
+https://www.zapper.fi/
